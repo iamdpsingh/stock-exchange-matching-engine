@@ -1,0 +1,10 @@
+{
+  "id": "configure",
+  "action": "configure",
+  "config": {
+    "symbol": "SYN",
+    "currency": "USD",
+    "tick_size": "1",
+    "lot_size": "1"
+  }
+}
